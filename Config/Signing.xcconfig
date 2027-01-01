@@ -1,0 +1,3 @@
+// App target only. Keep personal signing overrides outside the shared project.
+PRODUCT_BUNDLE_IDENTIFIER = com.isadraw.IsaDraw
+#include? "Signing.local.xcconfig"
